@@ -1,0 +1,11 @@
+{
+  "name": "Chess Clone — оффлайн шахматы",
+  "short_name": "ChessClone",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#302e2b",
+  "theme_color": "#81b64c",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

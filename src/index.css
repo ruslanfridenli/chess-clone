@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --color-chess-green: #81b64c;
+  --color-chess-dark: #769656;
+  --color-chess-light: #eeeed2;
+  --color-chess-cream: #f0d9b5;
+  --color-chess-brown: #b58863;
+  --color-chess-bg: #312e2b;
+  --color-chess-panel: #262421;
+  --color-chess-accent: #7fa650;
+  --color-chess-gold: #e8b64c;
+}
+
+:root {
+  --sq-light: #f0d9b5;
+  --sq-dark: #b58863;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #262421;
+  color: #e8e6e3;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.piece-svg svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.panel {
+  background: #3d3b38;
+  border: 1px solid #57534e;
+  border-radius: 10px;
+}
+.btn {
+  background: #57534e;
+  color: #e8e6e3;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: background .15s, transform .1s;
+}
+.btn:hover { background: #6b6862; }
+.btn:active { transform: scale(.97); }
+.btn-primary {
+  background: #81b64c;
+  color: #fff;
+  border-radius: 8px;
+  font-weight: 700;
+  transition: background .15s, transform .1s;
+}
+.btn-primary:hover { background: #8fc75b; }
+.btn-primary:disabled { opacity: .4; }
